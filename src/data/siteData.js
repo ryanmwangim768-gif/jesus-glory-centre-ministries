@@ -50,91 +50,93 @@ export const site = {
   ],
 };
 
+const asset = (path) => `${import.meta.env.BASE_URL}${path.replace(/^\/+/, '')}`;
+
 export const images = {
   // Church-supplied photographs (optimised for web).
   // Local hero photograph supplied by the church (optimised for web).
-  hero: '/images/hero.jpg',
-  churchGrounds: '/images/church-grounds.jpg',
+  hero: asset('images/hero.jpg'),
+  churchGrounds: asset('images/church-grounds.jpg'),
   // Breaking The Alabaster Worship Experience
-  worship: '/images/alabaster-1.jpg',
-  congregation: '/images/alabaster-2.jpg',
-  prayer: '/images/alabaster-3.jpg',
-  bible: '/images/alabaster-4.jpg',
-  interior: '/images/alabaster-5.jpg',
-  choir: '/images/alabaster-6.jpg',
+  worship: asset('images/alabaster-1.jpg'),
+  congregation: asset('images/alabaster-2.jpg'),
+  prayer: asset('images/alabaster-3.jpg'),
+  bible: asset('images/alabaster-4.jpg'),
+  interior: asset('images/alabaster-5.jpg'),
+  choir: asset('images/alabaster-6.jpg'),
   // National Annual Conference at JGCM 2026
-  celebration: '/images/conference-1.jpg',
-  celebrationAlt: '/images/conference-2.jpg',
-  pulpit: '/images/conference-3.jpg',
+  celebration: asset('images/conference-1.jpg'),
+  celebrationAlt: asset('images/conference-2.jpg'),
+  pulpit: asset('images/conference-3.jpg'),
   // Aliases for other sections (kept so existing references still work)
-  youth: '/images/alabaster-6.jpg',
-  youthGroup: '/images/alabaster-2.jpg',
-  children: '/images/alabaster-4.jpg',
-  childrenClass: '/images/alabaster-4.jpg',
-  women: '/images/alabaster-2.jpg',
-  womenGroup: '/images/alabaster-2.jpg',
-  men: '/images/conference-1.jpg',
-  menGroup: '/images/conference-1.jpg',
-  outreach: '/images/conference-2.jpg',
-  outreachTeam: '/images/conference-1.jpg',
-  cross: '/images/alabaster-1.jpg',
-  hands: '/images/alabaster-3.jpg',
-  choirAfrica: '/images/alabaster-6.jpg',
-  choirLarge: '/images/alabaster-2.jpg',
-  kenyaChurch: '/images/church-grounds.jpg',
+  youth: asset('images/alabaster-6.jpg'),
+  youthGroup: asset('images/alabaster-2.jpg'),
+  children: asset('images/alabaster-4.jpg'),
+  childrenClass: asset('images/alabaster-4.jpg'),
+  women: asset('images/alabaster-2.jpg'),
+  womenGroup: asset('images/alabaster-2.jpg'),
+  men: asset('images/conference-1.jpg'),
+  menGroup: asset('images/conference-1.jpg'),
+  outreach: asset('images/conference-2.jpg'),
+  outreachTeam: asset('images/conference-1.jpg'),
+  cross: asset('images/alabaster-1.jpg'),
+  hands: asset('images/alabaster-3.jpg'),
+  choirAfrica: asset('images/alabaster-6.jpg'),
+  choirLarge: asset('images/alabaster-2.jpg'),
+  kenyaChurch: asset('images/church-grounds.jpg'),
 };
 
 /** Church-supplied Breaking The Alabaster Worship Experience photographs. */
 export const alabasterPhotos = [
-  { src: '/images/alabaster-1.jpg', title: 'Breaking The Alabaster Worship Experience' },
-  { src: '/images/alabaster-2.jpg', title: 'Breaking The Alabaster Worship Experience' },
-  { src: '/images/alabaster-3.jpg', title: 'Breaking The Alabaster Worship Experience' },
-  { src: '/images/alabaster-4.jpg', title: 'Breaking The Alabaster Worship Experience' },
-  { src: '/images/alabaster-5.jpg', title: 'Breaking The Alabaster Worship Experience' },
-  { src: '/images/alabaster-6.jpg', title: 'Breaking The Alabaster Worship Experience' },
+  { src: asset('images/alabaster-1.jpg'), title: 'Breaking The Alabaster Worship Experience' },
+  { src: asset('images/alabaster-2.jpg'), title: 'Breaking The Alabaster Worship Experience' },
+  { src: asset('images/alabaster-3.jpg'), title: 'Breaking The Alabaster Worship Experience' },
+  { src: asset('images/alabaster-4.jpg'), title: 'Breaking The Alabaster Worship Experience' },
+  { src: asset('images/alabaster-5.jpg'), title: 'Breaking The Alabaster Worship Experience' },
+  { src: asset('images/alabaster-6.jpg'), title: 'Breaking The Alabaster Worship Experience' },
 ];
 
 /** Church-supplied praise and worship photographs (Breaking The Alabaster Worship Experience). */
 export const praisePhotos = [
-  { src: '/images/praise-2.jpg', title: 'Praise and Worship' },
-  { src: '/images/praise-3.jpg', title: 'Praise and Worship' },
-  { src: '/images/praise-4.jpg', title: 'Praise and Worship' },
-  { src: '/images/praise-5.jpg', title: 'Praise and Worship' },
-  { src: '/images/praise-6.jpg', title: 'Praise and Worship' },
-  { src: '/images/praise-7.jpg', title: 'Praise and Worship' },
+  { src: asset('images/praise-2.jpg'), title: 'Praise and Worship' },
+  { src: asset('images/praise-3.jpg'), title: 'Praise and Worship' },
+  { src: asset('images/praise-4.jpg'), title: 'Praise and Worship' },
+  { src: asset('images/praise-5.jpg'), title: 'Praise and Worship' },
+  { src: asset('images/praise-6.jpg'), title: 'Praise and Worship' },
+  { src: asset('images/praise-7.jpg'), title: 'Praise and Worship' },
 ];
 
 /** Church-supplied National Annual Conference at JGCM 2026 photographs. */
 export const conferencePhotos = [
-  { src: '/images/conference-1.jpg', title: 'National Annual Conference at JGCM 2026' },
-  { src: '/images/conference-2.jpg', title: 'National Annual Conference at JGCM 2026' },
-  { src: '/images/conference-3.jpg', title: 'National Annual Conference at JGCM 2026' },
+  { src: asset('images/conference-1.jpg'), title: 'National Annual Conference at JGCM 2026' },
+  { src: asset('images/conference-2.jpg'), title: 'National Annual Conference at JGCM 2026' },
+  { src: asset('images/conference-3.jpg'), title: 'National Annual Conference at JGCM 2026' },
 ];
 
 /** Church-supplied Youth Ministry photographs (optimised for web). */
 export const youthPhotos = [
-  { src: '/images/youth-1.jpg', title: 'Youth Ministry Moment' },
-  { src: '/images/youth-2.jpg', title: 'Youth Fellowship' },
-  { src: '/images/youth-3.jpg', title: 'Youth Gathering' },
+  { src: asset('images/youth-1.jpg'), title: 'Youth Ministry Moment' },
+  { src: asset('images/youth-2.jpg'), title: 'Youth Fellowship' },
+  { src: asset('images/youth-3.jpg'), title: 'Youth Gathering' },
 ];
 
 /** Church-supplied Sunday School Rally photographs (optimised for web). */
 export const childrenPhotos = [
-  { src: '/images/children-1.jpg', title: 'Sunday School Rally · Photo 1' },
-  { src: '/images/children-2.jpg', title: 'Sunday School Rally · Photo 2' },
-  { src: '/images/children-3.jpg', title: 'Sunday School Rally · Photo 3' },
-  { src: '/images/children-4.jpg', title: 'Sunday School Rally · Photo 4' },
-  { src: '/images/children-5.jpg', title: 'Sunday School Rally · Photo 5' },
+  { src: asset('images/children-1.jpg'), title: 'Sunday School Rally · Photo 1' },
+  { src: asset('images/children-2.jpg'), title: 'Sunday School Rally · Photo 2' },
+  { src: asset('images/children-3.jpg'), title: 'Sunday School Rally · Photo 3' },
+  { src: asset('images/children-4.jpg'), title: 'Sunday School Rally · Photo 4' },
+  { src: asset('images/children-5.jpg'), title: 'Sunday School Rally · Photo 5' },
 ];
 
 /** Church-supplied Woman Arise & Build Conference photographs (optimised for web). */
 export const womenPhotos = [
-  { src: '/images/women-1.jpg', title: 'Woman Arise & Build Conference · Photo 1' },
-  { src: '/images/women-2.jpg', title: 'Woman Arise & Build Conference · Photo 2' },
-  { src: '/images/women-3.jpg', title: 'Woman Arise & Build Conference · Photo 3' },
-  { src: '/images/women-4.jpg', title: 'Woman Arise & Build Conference · Photo 4' },
-  { src: '/images/women-5.jpg', title: 'Woman Arise & Build Conference · Photo 5' },
-  { src: '/images/women-6.jpg', title: 'Woman Arise & Build Conference · Photo 6' },
+  { src: asset('images/women-1.jpg'), title: 'Woman Arise & Build Conference · Photo 1' },
+  { src: asset('images/women-2.jpg'), title: 'Woman Arise & Build Conference · Photo 2' },
+  { src: asset('images/women-3.jpg'), title: 'Woman Arise & Build Conference · Photo 3' },
+  { src: asset('images/women-4.jpg'), title: 'Woman Arise & Build Conference · Photo 4' },
+  { src: asset('images/women-5.jpg'), title: 'Woman Arise & Build Conference · Photo 5' },
+  { src: asset('images/women-6.jpg'), title: 'Woman Arise & Build Conference · Photo 6' },
 ];
 
 export const nav = [
@@ -257,7 +259,7 @@ export const about = {
   ],
   leadership: [
     // Confirmed by the church: Bishop Geoffrey Gachie (photograph supplied).
-    { role: 'Bishop', name: 'Geoffrey Gachie', image: '/images/bishop-geoffrey-gachie.jpg' },
+    { role: 'Bishop', name: 'Geoffrey Gachie', image: asset('images/bishop-geoffrey-gachie.jpg') },
     { role: 'Associate Pastor', name: 'Name to be confirmed', image: images.bible },
     { role: 'Worship Leader', name: 'Name to be confirmed', image: images.choir },
     { role: 'Ministry Coordinators', name: 'Names to be confirmed', image: images.prayer },
