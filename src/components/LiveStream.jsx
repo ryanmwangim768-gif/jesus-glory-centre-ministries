@@ -46,8 +46,8 @@ export default function LiveStream({
           </a>
         </div>
         <p className="live-note">
-          If the player shows that the channel is offline, we are not streaming at the moment. The next live
-          service will appear here automatically — you can also open our YouTube channel to see upcoming streams.
+          If the player shows that the channel is offline, we are not streaming at the moment. Refresh this page
+          when the next service begins, or open our YouTube channel to see upcoming streams.
         </p>
       </Reveal>
     </div>
