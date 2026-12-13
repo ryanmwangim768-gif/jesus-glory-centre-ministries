@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import { Facebook, Instagram, Youtube, MapPin, ArrowUpRight, Mail, Phone, MessageCircle } from 'lucide-react';
 import Logo from './Logo.jsx';
-import { site, nav, ministries } from '../data/siteData.js';
+import { site, nav, ministries, youtubeLive } from '../data/siteData.js';
 
 const socialIcons = { facebook: Facebook, instagram: Instagram, youtube: Youtube };
 
@@ -25,6 +25,9 @@ export default function Footer() {
               <MessageCircle size={17} />
             </a>
           </div>
+          <a className="footer-live" href={youtubeLive.liveUrl} target="_blank" rel="noreferrer">
+            <span className="live-dot" aria-hidden="true" /> Watch services live
+          </a>
         </div>
 
         <div className="footer-col">

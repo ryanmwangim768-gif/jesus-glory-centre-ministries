@@ -1,12 +1,12 @@
 import { Link } from 'react-router-dom';
-import { ArrowRight, CalendarClock, Clock, MapPin } from 'lucide-react';
+import { ArrowRight, CalendarClock, Clock, MapPin, Youtube } from 'lucide-react';
 import PageHero from '../components/PageHero.jsx';
 import SmartImage from '../components/SmartImage.jsx';
 import Reveal from '../components/Reveal.jsx';
 import SectionHeading from '../components/SectionHeading.jsx';
 import PlaceholderNotice from '../components/PlaceholderNotice.jsx';
 import FAQ from '../components/FAQ.jsx';
-import { services, images } from '../data/siteData.js';
+import { services, images, youtubeLive } from '../data/siteData.js';
 
 export default function Services() {
   return (
@@ -53,7 +53,12 @@ export default function Services() {
             <p className="eyebrow">Plan your visit</p>
             <h2>At a glance</h2>
             <p>A simple overview of our gathering types. Full, confirmed times will be published here once supplied by the church office.</p>
-            <Link to="/contact" className="btn btn--gold">Ask about a service <ArrowRight size={16} /></Link>
+            <div className="btn-row">
+              <Link to="/contact" className="btn btn--gold">Ask about a service <ArrowRight size={16} /></Link>
+              <a href={youtubeLive.liveUrl} target="_blank" rel="noreferrer" className="btn btn--outline-light">
+                <Youtube size={16} /> Watch online
+              </a>
+            </div>
           </Reveal>
           <Reveal className="schedule-table" delay={100}>
             <div className="schedule-table__head">

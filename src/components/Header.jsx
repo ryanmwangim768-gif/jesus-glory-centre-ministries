@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import { ChevronDown, Menu, X, ArrowRight } from 'lucide-react';
 import Logo from './Logo.jsx';
-import { nav } from '../data/siteData.js';
+import { nav, youtubeLive } from '../data/siteData.js';
 
 function NavItem({ item, onNavigate, isMobile }) {
   const location = useLocation();
@@ -100,6 +100,16 @@ export default function Header() {
           </nav>
 
           <div className="header-actions">
+            <a
+              className="header-live"
+              href={youtubeLive.liveUrl}
+              target="_blank"
+              rel="noreferrer"
+              aria-label="Watch our services live on YouTube"
+            >
+              <span className="live-dot" aria-hidden="true" />
+              <span className="header-live__label">Watch Live</span>
+            </a>
             <Link to="/giving" className="btn btn--gold btn--small header-give">
               Give <ArrowRight size={15} />
             </Link>
@@ -127,6 +137,15 @@ export default function Header() {
             <Link to="/contact" className="btn btn--gold" onClick={() => setMobileOpen(false)}>
               Join Us <ArrowRight size={16} />
             </Link>
+            <a
+              href={youtubeLive.liveUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="btn btn--outline-light"
+              onClick={() => setMobileOpen(false)}
+            >
+              <span className="live-dot" aria-hidden="true" /> Watch Live
+            </a>
             <p>{'Thogoto, Kenya · All are welcome'}</p>
           </div>
         </nav>

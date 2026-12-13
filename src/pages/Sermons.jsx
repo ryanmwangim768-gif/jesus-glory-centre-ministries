@@ -6,6 +6,7 @@ import SmartImage from '../components/SmartImage.jsx';
 import Reveal from '../components/Reveal.jsx';
 import SectionHeading from '../components/SectionHeading.jsx';
 import PlaceholderNotice from '../components/PlaceholderNotice.jsx';
+import LiveStream from '../components/LiveStream.jsx';
 import { sermons, sermonCategories, images, youtubeChannel } from '../data/siteData.js';
 
 export default function Sermons() {
@@ -41,6 +42,15 @@ export default function Sermons() {
         lead="Browse a searchable library of teaching resources, with video and audio playback, categories and full descriptions."
         image={images.bible}
       />
+
+      <section className="section section--navy texture-section live-section" id="live">
+        <div className="container">
+          <LiveStream
+            title="Watch our services live"
+            lead="Our services and special gatherings are streamed live from Thogoto on the church’s official YouTube channel. When we are live, the service plays here automatically — no account needed to watch."
+          />
+        </div>
+      </section>
 
       <section className="section section--cream featured-sermon-section">
         <div className="container">

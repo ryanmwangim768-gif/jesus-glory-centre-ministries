@@ -16,6 +16,20 @@ const px = (id, width = 1400) =>
 /** Official YouTube channel supplied by the church. */
 export const youtubeChannel = 'https://www.youtube.com/@JesusGloryCentreMinistries';
 
+/**
+ * LIVE SERVICES — streamed from the church's official YouTube channel.
+ * The player below automatically follows whatever is live on the channel.
+ * To pin a specific stream instead (for example a service that has ended),
+ * paste its YouTube video ID into `pinnedVideoId` (e.g. 'weT28cepQd0').
+ */
+export const youtubeLive = {
+  channelId: 'UChseUyxrDjr_d9jJ3_BLQ0A',
+  channelUrl: youtubeChannel,
+  liveUrl: `${youtubeChannel}/live`,
+  subscribeUrl: `${youtubeChannel}?sub_confirmation=1`,
+  pinnedVideoId: '',
+};
+
 export const site = {
   name: 'Jesus Glory Centre Ministries',
   shortName: 'Jesus Glory Centre',

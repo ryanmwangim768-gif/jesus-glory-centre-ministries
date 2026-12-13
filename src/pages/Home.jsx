@@ -13,6 +13,7 @@ import {
 import SmartImage from '../components/SmartImage.jsx';
 import Reveal from '../components/Reveal.jsx';
 import SectionHeading from '../components/SectionHeading.jsx';
+import LiveStream from '../components/LiveStream.jsx';
 import { home, site, images, ministries, sermons, events, quickStats, youtubeChannel } from '../data/siteData.js';
 
 const heroActions = [
@@ -76,6 +77,16 @@ export default function Home() {
               <span>{s.label}</span>
             </Reveal>
           ))}
+        </div>
+      </section>
+
+      <section className="section section--navy texture-section live-section">
+        <div className="container">
+          <LiveStream
+            eyebrow="Church online"
+            title="Worship with us from anywhere"
+            lead="If you cannot be with us in Thogoto, join the service live on our official YouTube channel. The stream appears here automatically whenever we are live, so you can worship with the church family from wherever you are."
+          />
         </div>
       </section>
 
